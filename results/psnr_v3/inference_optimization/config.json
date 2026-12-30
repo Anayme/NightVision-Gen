@@ -1,0 +1,42 @@
+{
+  "version": "v3_inference_v1",
+  "checkpoints": {
+    "A": "6ef1f5798151eb157a69dc353138b726e14ee1c1a1cec3ddab49215dae051f98",
+    "B": "93748530b1ce582fe7c700e548c5d2b98b276a6d153731687473acb3d8e49cb0",
+    "C": "0f2c1359954c9d34836aafbce5af8c11ea3f409829b4c8e8025ca579e810bb42"
+  },
+  "ids": [
+    "00177",
+    "00248",
+    "00461",
+    "00527",
+    "00227",
+    "00053",
+    "00503",
+    "00266",
+    "00424",
+    "00487",
+    "00080",
+    "00463",
+    "00257",
+    "00196",
+    "00601",
+    "00081"
+  ],
+  "configs": [
+    "baseline_64_20",
+    "ddim_10",
+    "ddim_40",
+    "stride_32",
+    "ensemble_seed2",
+    "tta_hflip",
+    "ensemble_3",
+    "ensemble_dense"
+  ],
+  "seed": 42,
+  "tile_batch": 2,
+  "gamma": 0.3,
+  "default_steps": 20,
+  "default_stride": 64,
+  "second_seed_offset": 10000000
+}

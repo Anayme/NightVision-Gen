@@ -1,0 +1,4 @@
+split,image_pairs,patch_pairs
+Train,620,33480
+Validation,69,1380
+Test,100,

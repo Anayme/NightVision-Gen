@@ -1,0 +1,44 @@
+﻿# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Datasets
+datasets/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary training checkpoints
+**/latest.pt
+**/last.pt
+*.tmp
+
+# Archives
+notebooks.zip
+
+# Credentials
+.env
+.env.*
+
+# Generated images (selected figures will be added separately)
+results/**/*.png
+
+# Model checkpoints
+results/**/*.pt
+!results/**/best.pt
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Original notebooks remain available locally
+/notebooks/*.ipynb
+
+# Final submission - five notebooks
+!/notebooks/01_Data_Preparation_and_Baselines.ipynb
+!/notebooks/02_Model_A.ipynb
+!/notebooks/03_Model_B.ipynb
+!/notebooks/04_Models_ABC_Improvements.ipynb
+!/notebooks/05_Evaluation_and_Results.ipynb

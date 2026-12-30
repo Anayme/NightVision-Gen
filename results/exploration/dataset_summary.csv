@@ -1,0 +1,4 @@
+split,image_pairs,average_low_brightness,average_gt_brightness,average_brightness_gain
+Test,100,14.5,94.51,80.01
+Train,620,16.3,114.5,98.2
+Validation,69,14.12,108.29,94.17

@@ -1,0 +1,4 @@
+model,updates,selected_update,psnr,ssim,gamma_psnr,v2_dev_psnr,gain_vs_v2,best_checkpoint
+B,40000,24000,20.922367696693,0.7594820149242878,14.68427388014734,19.0102,1.9121676966930004,d:\5IIR\AI générative visuel\Night vision project\results\psnr_v3\residual_ddpm\model_B_v3\best.pt
+A,40000,24000,20.996382538459173,0.765018954873085,14.68427388014734,19.7062,1.2901825384591739,d:\5IIR\AI générative visuel\Night vision project\results\psnr_v3\residual_ddpm\model_A_v3\best.pt
+C,40000,24000,20.82021611326497,0.774401631206274,14.68427388014734,18.9859,1.8343161132649684,d:\5IIR\AI générative visuel\Night vision project\results\psnr_v3\residual_ddpm\model_C_v3\best.pt

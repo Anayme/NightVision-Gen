@@ -1,0 +1,4 @@
+split,pairs,percentage
+Train,620,78.58
+Validation,69,8.75
+Test,100,12.67

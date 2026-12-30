@@ -1,0 +1,12 @@
+{
+  "ddim_steps": 20,
+  "seed": 42,
+  "checkpoint_A": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\results\\diffusion\\model_A_x0\\best.pt",
+  "checkpoint_B": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\results\\diffusion\\model_B_x0\\best.pt",
+  "updates": {
+    "A": 29000,
+    "B": 25000
+  },
+  "validation_count": 64,
+  "selection": "mean validation PSNR across A and B"
+}

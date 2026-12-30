@@ -1,0 +1,4 @@
+model,source_update,additional_updates,selected_update,initial_psnr,psnr,initial_ssim,ssim,delta_psnr,best_checkpoint
+A,29000,15000,0,18.13996317747925,18.13996317747925,0.7228158134967089,0.7228158134967089,0.0,d:\5IIR\AI générative visuel\Night vision project\results\psnr_v2\overnight_abc\model_A_v2\best.pt
+B,25000,15000,5000,17.302062723307415,17.76244692053444,0.6964884083718061,0.701628040522337,0.4603841972270253,d:\5IIR\AI générative visuel\Night vision project\results\psnr_v2\overnight_abc\model_B_v2\best.pt
+C,25000,15000,5000,17.302062723307415,17.754888433613743,0.6964884083718061,0.706673989072442,0.45282571030632823,d:\5IIR\AI générative visuel\Night vision project\results\psnr_v2\overnight_abc\model_C_v2\best.pt

@@ -1,0 +1,9 @@
+{
+  "gamma": 0.3,
+  "clahe_clip_limit": 4.0,
+  "clahe_tile_grid": [
+    8,
+    8
+  ],
+  "selection_metric": "mean validation PSNR"
+}

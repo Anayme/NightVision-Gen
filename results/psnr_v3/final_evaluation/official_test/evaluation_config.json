@@ -1,0 +1,641 @@
+{
+  "version": "v3_frozen_seed2_v1",
+  "checkpoints": {
+    "A": "6ef1f5798151eb157a69dc353138b726e14ee1c1a1cec3ddab49215dae051f98",
+    "B": "93748530b1ce582fe7c700e548c5d2b98b276a6d153731687473acb3d8e49cb0",
+    "C": "0f2c1359954c9d34836aafbce5af8c11ea3f409829b4c8e8025ca579e810bb42"
+  },
+  "methods": [
+    "Input",
+    "Gamma",
+    "CLAHE",
+    "A_Single",
+    "A_Ensemble",
+    "B_Single",
+    "B_Ensemble",
+    "C_Single",
+    "C_Ensemble"
+  ],
+  "seed": 42,
+  "second_seed_offset": 10000000,
+  "ddim_steps": 20,
+  "stride": 64,
+  "patch_size": 128,
+  "tile_batch": 2,
+  "gamma": 0.3,
+  "baseline": {
+    "gamma": 0.3,
+    "clahe_clip_limit": 4.0,
+    "clahe_tile_grid": [
+      8,
+      8
+    ],
+    "selection_metric": "mean validation PSNR"
+  },
+  "lpips": "alex_v0.1",
+  "saturation": "any_channel_ge_1",
+  "window": "0.25+0.75*Hann_floor_0.01",
+  "stage": "official_test",
+  "images": [
+    {
+      "id": "00690",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00690.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00690.png",
+      "seed_index": 0
+    },
+    {
+      "id": "00691",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00691.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00691.png",
+      "seed_index": 1
+    },
+    {
+      "id": "00692",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00692.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00692.png",
+      "seed_index": 2
+    },
+    {
+      "id": "00693",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00693.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00693.png",
+      "seed_index": 3
+    },
+    {
+      "id": "00694",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00694.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00694.png",
+      "seed_index": 4
+    },
+    {
+      "id": "00695",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00695.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00695.png",
+      "seed_index": 5
+    },
+    {
+      "id": "00696",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00696.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00696.png",
+      "seed_index": 6
+    },
+    {
+      "id": "00697",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00697.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00697.png",
+      "seed_index": 7
+    },
+    {
+      "id": "00698",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00698.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00698.png",
+      "seed_index": 8
+    },
+    {
+      "id": "00699",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00699.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00699.png",
+      "seed_index": 9
+    },
+    {
+      "id": "00700",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00700.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00700.png",
+      "seed_index": 10
+    },
+    {
+      "id": "00701",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00701.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00701.png",
+      "seed_index": 11
+    },
+    {
+      "id": "00702",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00702.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00702.png",
+      "seed_index": 12
+    },
+    {
+      "id": "00703",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00703.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00703.png",
+      "seed_index": 13
+    },
+    {
+      "id": "00704",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00704.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00704.png",
+      "seed_index": 14
+    },
+    {
+      "id": "00705",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00705.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00705.png",
+      "seed_index": 15
+    },
+    {
+      "id": "00706",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00706.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00706.png",
+      "seed_index": 16
+    },
+    {
+      "id": "00707",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00707.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00707.png",
+      "seed_index": 17
+    },
+    {
+      "id": "00708",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00708.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00708.png",
+      "seed_index": 18
+    },
+    {
+      "id": "00709",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00709.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00709.png",
+      "seed_index": 19
+    },
+    {
+      "id": "00710",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00710.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00710.png",
+      "seed_index": 20
+    },
+    {
+      "id": "00711",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00711.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00711.png",
+      "seed_index": 21
+    },
+    {
+      "id": "00712",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00712.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00712.png",
+      "seed_index": 22
+    },
+    {
+      "id": "00713",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00713.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00713.png",
+      "seed_index": 23
+    },
+    {
+      "id": "00714",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00714.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00714.png",
+      "seed_index": 24
+    },
+    {
+      "id": "00715",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00715.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00715.png",
+      "seed_index": 25
+    },
+    {
+      "id": "00716",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00716.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00716.png",
+      "seed_index": 26
+    },
+    {
+      "id": "00717",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00717.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00717.png",
+      "seed_index": 27
+    },
+    {
+      "id": "00718",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00718.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00718.png",
+      "seed_index": 28
+    },
+    {
+      "id": "00719",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00719.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00719.png",
+      "seed_index": 29
+    },
+    {
+      "id": "00720",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00720.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00720.png",
+      "seed_index": 30
+    },
+    {
+      "id": "00721",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00721.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00721.png",
+      "seed_index": 31
+    },
+    {
+      "id": "00722",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00722.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00722.png",
+      "seed_index": 32
+    },
+    {
+      "id": "00723",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00723.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00723.png",
+      "seed_index": 33
+    },
+    {
+      "id": "00724",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00724.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00724.png",
+      "seed_index": 34
+    },
+    {
+      "id": "00725",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00725.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00725.png",
+      "seed_index": 35
+    },
+    {
+      "id": "00726",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00726.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00726.png",
+      "seed_index": 36
+    },
+    {
+      "id": "00727",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00727.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00727.png",
+      "seed_index": 37
+    },
+    {
+      "id": "00728",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00728.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00728.png",
+      "seed_index": 38
+    },
+    {
+      "id": "00729",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00729.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00729.png",
+      "seed_index": 39
+    },
+    {
+      "id": "00730",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00730.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00730.png",
+      "seed_index": 40
+    },
+    {
+      "id": "00731",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00731.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00731.png",
+      "seed_index": 41
+    },
+    {
+      "id": "00732",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00732.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00732.png",
+      "seed_index": 42
+    },
+    {
+      "id": "00733",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00733.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00733.png",
+      "seed_index": 43
+    },
+    {
+      "id": "00734",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00734.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00734.png",
+      "seed_index": 44
+    },
+    {
+      "id": "00735",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00735.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00735.png",
+      "seed_index": 45
+    },
+    {
+      "id": "00736",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00736.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00736.png",
+      "seed_index": 46
+    },
+    {
+      "id": "00737",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00737.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00737.png",
+      "seed_index": 47
+    },
+    {
+      "id": "00738",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00738.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00738.png",
+      "seed_index": 48
+    },
+    {
+      "id": "00739",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00739.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00739.png",
+      "seed_index": 49
+    },
+    {
+      "id": "00740",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00740.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00740.png",
+      "seed_index": 50
+    },
+    {
+      "id": "00741",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00741.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00741.png",
+      "seed_index": 51
+    },
+    {
+      "id": "00742",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00742.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00742.png",
+      "seed_index": 52
+    },
+    {
+      "id": "00743",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00743.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00743.png",
+      "seed_index": 53
+    },
+    {
+      "id": "00744",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00744.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00744.png",
+      "seed_index": 54
+    },
+    {
+      "id": "00745",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00745.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00745.png",
+      "seed_index": 55
+    },
+    {
+      "id": "00746",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00746.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00746.png",
+      "seed_index": 56
+    },
+    {
+      "id": "00747",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00747.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00747.png",
+      "seed_index": 57
+    },
+    {
+      "id": "00748",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00748.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00748.png",
+      "seed_index": 58
+    },
+    {
+      "id": "00749",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00749.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00749.png",
+      "seed_index": 59
+    },
+    {
+      "id": "00750",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00750.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00750.png",
+      "seed_index": 60
+    },
+    {
+      "id": "00751",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00751.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00751.png",
+      "seed_index": 61
+    },
+    {
+      "id": "00752",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00752.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00752.png",
+      "seed_index": 62
+    },
+    {
+      "id": "00753",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00753.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00753.png",
+      "seed_index": 63
+    },
+    {
+      "id": "00754",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00754.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00754.png",
+      "seed_index": 64
+    },
+    {
+      "id": "00755",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00755.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00755.png",
+      "seed_index": 65
+    },
+    {
+      "id": "00756",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00756.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00756.png",
+      "seed_index": 66
+    },
+    {
+      "id": "00757",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00757.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00757.png",
+      "seed_index": 67
+    },
+    {
+      "id": "00758",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00758.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00758.png",
+      "seed_index": 68
+    },
+    {
+      "id": "00759",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00759.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00759.png",
+      "seed_index": 69
+    },
+    {
+      "id": "00760",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00760.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00760.png",
+      "seed_index": 70
+    },
+    {
+      "id": "00761",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00761.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00761.png",
+      "seed_index": 71
+    },
+    {
+      "id": "00762",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00762.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00762.png",
+      "seed_index": 72
+    },
+    {
+      "id": "00763",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00763.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00763.png",
+      "seed_index": 73
+    },
+    {
+      "id": "00764",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00764.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00764.png",
+      "seed_index": 74
+    },
+    {
+      "id": "00765",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00765.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00765.png",
+      "seed_index": 75
+    },
+    {
+      "id": "00766",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00766.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00766.png",
+      "seed_index": 76
+    },
+    {
+      "id": "00767",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00767.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00767.png",
+      "seed_index": 77
+    },
+    {
+      "id": "00768",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00768.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00768.png",
+      "seed_index": 78
+    },
+    {
+      "id": "00769",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00769.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00769.png",
+      "seed_index": 79
+    },
+    {
+      "id": "00770",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00770.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00770.png",
+      "seed_index": 80
+    },
+    {
+      "id": "00771",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00771.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00771.png",
+      "seed_index": 81
+    },
+    {
+      "id": "00772",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00772.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00772.png",
+      "seed_index": 82
+    },
+    {
+      "id": "00773",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00773.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00773.png",
+      "seed_index": 83
+    },
+    {
+      "id": "00774",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00774.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00774.png",
+      "seed_index": 84
+    },
+    {
+      "id": "00775",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00775.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00775.png",
+      "seed_index": 85
+    },
+    {
+      "id": "00776",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00776.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00776.png",
+      "seed_index": 86
+    },
+    {
+      "id": "00777",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00777.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00777.png",
+      "seed_index": 87
+    },
+    {
+      "id": "00778",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00778.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00778.png",
+      "seed_index": 88
+    },
+    {
+      "id": "00779",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00779.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00779.png",
+      "seed_index": 89
+    },
+    {
+      "id": "00780",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00780.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00780.png",
+      "seed_index": 90
+    },
+    {
+      "id": "00781",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00781.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00781.png",
+      "seed_index": 91
+    },
+    {
+      "id": "00782",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00782.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00782.png",
+      "seed_index": 92
+    },
+    {
+      "id": "00783",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00783.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00783.png",
+      "seed_index": 93
+    },
+    {
+      "id": "00784",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00784.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00784.png",
+      "seed_index": 94
+    },
+    {
+      "id": "00785",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00785.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00785.png",
+      "seed_index": 95
+    },
+    {
+      "id": "00786",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00786.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00786.png",
+      "seed_index": 96
+    },
+    {
+      "id": "00787",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00787.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00787.png",
+      "seed_index": 97
+    },
+    {
+      "id": "00788",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00788.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00788.png",
+      "seed_index": 98
+    },
+    {
+      "id": "00789",
+      "low": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\Input\\00789.png",
+      "gt": "D:\\5IIR\\AI g\u00e9n\u00e9rative visuel\\Night vision project\\datasets\\LOL-v2\\Test\\GT\\00789.png",
+      "seed_index": 99
+    }
+  ]
+}
